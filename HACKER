@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>تنبيه أمني</title>
+    <style>
+        body { background-color: black; color: red; font-family: Arial, sans-serif; text-align: center; display: flex; justify-content: center; align-items: center; height: 100vh; margin: 0; }
+        .msg { font-size: 24px; animation: blink 1s infinite; }
+        @keyframes blink { 50% { opacity: 0; } }
+    </style>
+</head>
+<body>
+    <div class="msg">Your Phon Has Been Hacked</div>
+    <script>
+        // إغلاق الشريط العلوي (يعمل على بعض المتصفحات)
+        window.scrollTo(0, 1);
+        // إعادة تحميل الصفحة كل ثانية لخلق وهم التجميد
+        setInterval(function() {
+            location.reload();
+        }, 1000);
+    </script>
+</body>
+</html>
